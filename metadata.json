@@ -1,0 +1,6 @@
+{
+  "name": "SI Services - De l'Afrique au monde",
+  "description": "Vitrine d'affaires et portail officiel de SI Services (Société Internationale Services) : exploitation, production, événementiel, commerce et accompagnement au Sénégal et à l'international.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
